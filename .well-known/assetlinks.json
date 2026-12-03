@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ahmadfastfood.app",
+      "sha256_cert_fingerprints": ["BF:1E:D2:73:A9:BB:F9:C0:DF:EB:7B:0B:FB:FC:E8:C2:38:9C:54:55:50:3A:EE:9F:81:AC:03:C1:33:C9:F6:EB"]
+    }
+  }
+]
