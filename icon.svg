@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#e63e1f"/>
+  <g>
+    <!-- bottom bun -->
+    <path d="M118 372 h276 v18 a58 58 0 0 1 -58 58 h-160 a58 58 0 0 1 -58 -58 z" fill="#ef9b0b"/>
+    <!-- patty -->
+    <rect x="96" y="312" width="320" height="62" rx="31" fill="#4a2c14"/>
+    <!-- lettuce -->
+    <path d="M92 318 q24 -26 48 0 t48 0 t48 0 t48 0 t48 0 t48 0 t48 0 q14 -14 24 -4 l-6 22 q-20 12 -40 0 t-40 0 t-40 0 t-40 0 t-40 0 t-40 0 t-40 0 t-40 0 z" fill="#2fa84f"/>
+    <!-- cheese with drips -->
+    <path d="M108 268 h296 a22 22 0 0 1 -6 30 q-14 12 -30 0 l-14 -12 v58 a14 14 0 0 1 -28 0 v-52 h-124 v58 a14 14 0 0 1 -28 0 v-52 h-8 l-14 12 q-16 12 -30 0 a22 22 0 0 1 -14 -42 z" fill="#ffd400"/>
+    <!-- top bun -->
+    <path d="M110 268 c0 -84 62 -148 146 -148 s146 64 146 148 z" fill="#f09a0c"/>
+    <path d="M150 236 c10 -52 52 -92 108 -100 c-46 20 -76 56 -84 104 c-8 2 -16 0 -24 -4z" fill="#f7b733" opacity="0.7"/>
+    <!-- sesame seeds -->
+    <g fill="#ffe066">
+      <ellipse cx="196" cy="176" rx="7" ry="5" transform="rotate(-18 196 176)"/>
+      <ellipse cx="256" cy="156" rx="7" ry="5" transform="rotate(8 256 156)"/>
+      <ellipse cx="316" cy="178" rx="7" ry="5" transform="rotate(20 316 178)"/>
+      <ellipse cx="226" cy="212" rx="7" ry="5" transform="rotate(-8 226 212)"/>
+      <ellipse cx="292" cy="214" rx="7" ry="5" transform="rotate(12 292 214)"/>
+      <ellipse cx="168" cy="216" rx="7" ry="5" transform="rotate(-24 168 216)"/>
+      <ellipse cx="344" cy="220" rx="7" ry="5" transform="rotate(24 344 220)"/>
+    </g>
+  </g>
+</svg>
